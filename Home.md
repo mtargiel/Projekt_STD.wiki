@@ -1,2 +1,2 @@
-Łukasz Goździk
+Łukasz Goździk;
 Michał Targiel
